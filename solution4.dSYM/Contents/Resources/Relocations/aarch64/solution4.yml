@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/nahome/INET 3101 assignment 4/solution4'
+relocations:     []
+...
