@@ -36,3 +36,5 @@ Alphabetical sorting is handled by copying only assigned seats into a temporary 
 - **Full array rewrite on every save** — The entire 48-seat array is written to disk after each change, even if only one seat changed; this is fine at this scale but would be inefficient for larger datasets
 - **No concurrent access protection** — If two instances of the program ran simultaneously, they could overwrite each other's data files
 - **Data tied to struct layout** — If the `Seat` struct is ever changed (e.g., longer name fields), old `.dat` files become unreadable and incompatible
+
+<img width="909" height="771" alt="Screenshot 2026-04-12 at 9 46 54 PM" src="https://github.com/user-attachments/assets/b4440fb5-4c20-4ba5-be90-55de71b55b95" />
